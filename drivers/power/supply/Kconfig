@@ -8,6 +8,10 @@ menuconfig POWER_SUPPLY
 
 if POWER_SUPPLY
 
+config BATTERY_ID_VIA_ADC
+	bool "battery id via adc"
+	default y
+
 config POWER_SUPPLY_DEBUG
 	bool "Power supply debug"
 	help
@@ -550,6 +554,20 @@ config CHARGER_BQ25890
 	help
 	  Say Y to enable support for the TI BQ25890 battery charger.
 
+config CHARGER_SGM4154X
+	tristate "SGM SGM4154X Charger"
+	depends on I2C && (GPIOLIB || COMPILE_TEST)
+	select REGMAP_I2C
+
+config CHARGER_SY6970
+	tristate "SY SY6970 Charger"
+	depends on I2C && (GPIOLIB || COMPILE_TEST)
+	select REGMAP_I2C
+
+config GXY_TIME_TO_FULL_NOW
+	bool "Using gxy time to full feature"
+	default n
+
 config CHARGER_SMB347
 	tristate "Summit Microelectronics SMB347 Battery Charger"
 	depends on I2C
@@ -609,5 +627,21 @@ config CHARGER_RT9455
 	select REGMAP_I2C
 	help
 	  Say Y to enable support for Richtek RT9455 battery charger.
+
+config CHARGER_FAN54015
+	tristate "Fairchild FAN54015 Charger"
+	depends on I2C || COMPILE_TEST
+
+config CHARGER_ETA6937
+	tristate "ETA solutions ETA6937CSU Charger"
+	depends on I2C || COMPILE_TEST
+
+config FUEL_GAUGE_SC27XX
+	tristate "Spreadtrum SC27XX fuel gauge driver"
+	depends on MFD_SC27XX_PMIC || COMPILE_TEST
+
+config FAST_CHARGER_SC2730
+	tristate "Spreadtrum SC2730 fast charger driver"
+	depends on MFD_SC27XX_PMIC || COMPILE_TEST
 
 endif # POWER_SUPPLY
