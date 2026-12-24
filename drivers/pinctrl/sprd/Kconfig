@@ -13,6 +13,12 @@ config PINCTRL_SPRD
 	help
 	  Say Y here to enable Spreadtrum pinctrl driver
 
+config PINCTRL_SPRD_SHARKL5PRO
+	bool "Spreadtrum Sharkl5Pro pinctrl driver"
+	depends on PINCTRL_SPRD
+	help
+	  Say Y here to enable Spreadtrum Sharkl5Pro pinctrl driver
+
 config PINCTRL_SPRD_SC9860
 	bool "Spreadtrum SC9860 pinctrl driver"
 	depends on PINCTRL_SPRD
