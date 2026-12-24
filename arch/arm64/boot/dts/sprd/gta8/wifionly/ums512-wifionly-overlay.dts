@@ -1,0 +1,14 @@
+/dts-v1/;
+/plugin/;
+
+#define GTA8_WIFIONLY 1
+
+/* Source: stock-base arch/arm64/boot/dts/sprd/ums512-wifionly-overlay.dts */
+/ {
+	model = "Unisoc UMS512 25c10 board";
+	compatible = "sprd,ums512-25c10";
+	sprd,sc-id = "ums512 wifionly 1000";
+	sprd,board_id = <0x1100>; /* XX00:base board, XX00~XXFF:customize board */
+};
+
+#include "../ums512-gta8-common.dtsi"
