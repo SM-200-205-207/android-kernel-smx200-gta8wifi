@@ -210,6 +210,12 @@ config USB_ULPI_VIEWPORT
 	  Provides read/write operations to the ULPI phy register set for
 	  controllers with a viewport register (e.g. Chipidea/ARC controllers).
 
+config SPRD_SHARKL5_USB2_PHY
+	tristate "Spreadtrum Sharkl5 USB2 PHY Driver"
+	select USB_PHY
+	help
+	  Spreadtrum Sharkl5/UMS512 USB2 PHY driver.
+
 config DUAL_ROLE_USB_INTF
 	bool "Generic DUAL ROLE sysfs interface"
 	depends on SYSFS && USB_PHY
