@@ -69,6 +69,7 @@ config SPRD_TIME_SYNC_CP
 
 source drivers/soc/sprd/iommu/Kconfig
 source "drivers/soc/sprd/domain/Kconfig"
+source "drivers/soc/sprd/modem/Kconfig"
 source "drivers/soc/sprd/autotest/Kconfig"
 
 config SPRD_DEBUG

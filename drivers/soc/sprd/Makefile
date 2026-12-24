@@ -6,6 +6,7 @@ obj-$(CONFIG_SPRD_TIME_SYNC_CP) += sprd_time_sync_cp.o
 obj-$(CONFIG_SPRD_IOMMU)        += iommu/
 obj-$(CONFIG_SPRD_PMIC_SYSCON)	+= sprd_pmic_syscon.o
 obj-y				+= domain/
+obj-y				+= modem/
 obj-$(CONFIG_SPRD_POWER)	+= power/
 obj-y				+= performance/
 obj-y				+= pub/
