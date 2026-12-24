@@ -53,12 +53,26 @@ obj-$(CONFIG_GENWQE)		+= genwqe/
 obj-$(CONFIG_ECHO)		+= echo/
 obj-$(CONFIG_VEXPRESS_SYSCFG)	+= vexpress-syscfg.o
 obj-$(CONFIG_CXL_BASE)		+= cxl/
+obj-$(CONFIG_SPRD_VSP)		+= sprd_vsp/
+obj-$(CONFIG_SPRD_JPG)		+= sprd_jpg/
 obj-$(CONFIG_ASPEED_LPC_CTRL)	+= aspeed-lpc-ctrl.o
 obj-$(CONFIG_ASPEED_LPC_SNOOP)	+= aspeed-lpc-snoop.o
 obj-$(CONFIG_PCI_ENDPOINT_TEST)	+= pci_endpoint_test.o
 
+obj-y				+= sprdwcn/
 obj-$(CONFIG_UID_SYS_STATS)	+= uid_sys_stats.o
+obj-$(CONFIG_SPRD_UID)		+= sprd_uid.o
 obj-$(CONFIG_MEMORY_STATE_TIME)	+= memory_state_time.o
+obj-y				+= sprd_apdu/
+obj-y				+= sprd_audio/
+obj-y				+= sprd_map/
+obj-$(CONFIG_SPRD_SOCID)	+= sprd_soc_id.o
+obj-y				+= huaqin/
+obj-$(CONFIG_INPUT_SAR5)	+= sar/sx933x/
+obj-$(CONFIG_INPUT_HX9031A)	+= sar/hx9031/
+obj-$(CONFIG_INPUT_HX9031A)	+= sar/
+obj-$(CONFIG_INPUT_HALL)	+= hall/
+obj-y				+= sensors_class/
 
 lkdtm-$(CONFIG_LKDTM)		+= lkdtm_core.o
 lkdtm-$(CONFIG_LKDTM)		+= lkdtm_bugs.o
