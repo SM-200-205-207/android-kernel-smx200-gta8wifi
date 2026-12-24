@@ -276,6 +276,27 @@ config ARM_PXA2xx_CPUFREQ
 
 	  If in doubt, say N.
 
+choice
+	tristate "SPRD cpufreq driver select"
+	optional
+	default ARM_SPRD_HW_CPUFREQ if CPU_FREQ
+
+config ARM_SPRD_HW_CPUFREQ
+	tristate "Hardware cpufreq driver"
+	depends on ARCH_SPRD && CPU_FREQ
+	select PM_OPP
+	help
+	  Spreadtrum hardware DVFS cpufreq driver.
+
+endchoice
+
+config ARM_SPRD_HW_CPUFREQ_NORMAL
+	tristate "Sprd apcpu hardware dvfs driver for sharkl5 family SOCs"
+	depends on ARM_SPRD_HW_CPUFREQ
+	default n
+	help
+	  Hardware DVFS driver for sharkl5/ums512 SoCs.
+
 config ACPI_CPPC_CPUFREQ
 	tristate "CPUFreq driver based on the ACPI CPPC spec"
 	depends on ACPI_PROCESSOR
