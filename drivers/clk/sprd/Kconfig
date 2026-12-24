@@ -1,0 +1,12 @@
+config SPRD_COMMON_CLK
+	tristate "Clock support for Spreadtrum SoCs"
+	depends on ARCH_SPRD || COMPILE_TEST
+	select REGMAP_MMIO
+	help
+	  Support for the Spreadtrum common clock framework.
+
+config SPRD_SHARKL5PRO_CLK
+	tristate "Clock support for Spreadtrum SharkL5Pro SoCs"
+	depends on SPRD_COMMON_CLK
+	help
+	  Support for the Spreadtrum SharkL5Pro / UMS512 clock controller.
