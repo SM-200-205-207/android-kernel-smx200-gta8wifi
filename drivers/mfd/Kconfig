@@ -322,6 +322,16 @@ config MFD_DA9150
 	  Additional drivers must be enabled in order to use the specific
 	  features of the device.
 
+config MFD_SC2703
+	tristate "Spreadtrum Communications SC2703 PMIC"
+	depends on ARCH_SPRD || COMPILE_TEST
+	depends on I2C
+	select MFD_CORE
+	select REGMAP_I2C
+	select REGMAP_IRQ
+	help
+	  This adds support for the SC2703 PMIC.
+
 config MFD_DLN2
 	tristate "Diolan DLN2 support"
 	select MFD_CORE
@@ -1056,6 +1066,22 @@ config MFD_SMSC
 
         To compile this driver as a module, choose M here: the
         module will be called smsc.
+
+choice
+	tristate "SPRD PMIC MFD driver select"
+	optional
+
+config MFD_SC27XX_PMIC
+	tristate "Spreadtrum SC27xx PMICs"
+	depends on ARCH_SPRD || COMPILE_TEST
+	depends on SPI_MASTER
+	select MFD_CORE
+	select REGMAP_SPI
+	select REGMAP_IRQ
+	help
+	  Support for Spreadtrum SC27xx PMICs over SPI.
+
+endchoice
 
 config ABX500_CORE
 	bool "ST-Ericsson ABX500 Mixed Signal Circuit register functions"
