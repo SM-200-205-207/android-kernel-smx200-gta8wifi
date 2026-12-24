@@ -788,6 +788,15 @@ config UNIPHIER_WATCHDOG
 	  To compile this driver as a module, choose M here: the
 	  module will be called uniphier_wdt.
 
+config SPRD_WATCHDOG_FIQ
+	tristate "Spreadtrum watchdog support with FIQ ISR"
+	depends on ARCH_SPRD || COMPILE_TEST
+	select WATCHDOG_CORE
+
+config SPRD_WATCHDOG_PMIC
+	tristate "SPRD PMIC WDT Watchdog timer"
+	depends on ARCH_SPRD && SPI_SPRD_ADI
+
 # AVR32 Architecture
 
 config AT32AP700X_WDT
