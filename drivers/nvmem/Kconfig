@@ -144,4 +144,17 @@ config MESON_EFUSE
 	  This driver can also be built as a module. If so, the module
 	  will be called nvmem_meson_efuse.
 
+
+config SPRD_EFUSE
+	tristate "Spreadtrum normal eFuse Support"
+	depends on (ARCH_SPRD || COMPILE_TEST) && HAS_IOMEM
+
+config SPRD_CACHE_EFUSE
+	tristate "Spreadtrum normal cache eFuse Support"
+	depends on (ARCH_SPRD || COMPILE_TEST) && HAS_IOMEM
+
+config SC27XX_EFUSE
+	tristate "Spreadtrum SC27XX eFuse Support"
+	depends on (MFD_SC27XX_PMIC || COMPILE_TEST) && HAS_IOMEM
+
 endif
