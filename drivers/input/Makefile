@@ -17,6 +17,9 @@ obj-$(CONFIG_INPUT_LEDS)	+= input-leds.o
 obj-$(CONFIG_INPUT_MOUSEDEV)	+= mousedev.o
 obj-$(CONFIG_INPUT_JOYDEV)	+= joydev.o
 obj-$(CONFIG_INPUT_EVDEV)	+= evdev.o
+obj-$(CONFIG_SEC_INPUT_BOOSTER)	+= input_booster.o
+obj-$(CONFIG_SEC_INPUT_BOOSTER)	+= evdev_booster.o
+obj-$(CONFIG_SEC_INPUT_BOOSTER)	+= input_booster_unisoc.o
 obj-$(CONFIG_INPUT_EVBUG)	+= evbug.o
 
 obj-$(CONFIG_INPUT_KEYBOARD)	+= keyboard/
@@ -31,3 +34,4 @@ obj-$(CONFIG_INPUT_KEYRESET)	+= keyreset.o
 obj-$(CONFIG_INPUT_KEYCOMBO)	+= keycombo.o
 
 obj-$(CONFIG_RMI4_CORE)		+= rmi4/
+obj-y				+= sec_cmd.o
