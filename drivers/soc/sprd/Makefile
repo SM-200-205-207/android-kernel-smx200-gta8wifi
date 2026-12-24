@@ -15,3 +15,7 @@ obj-$(CONFIG_SPRD_HWFEATURE)	+= sprd_hwfeature.o
 obj-$(CONFIG_SPRD_HRTIMER_DEBUG)	+= sprd_hrtimer_debug.o
 obj-$(CONFIG_SPRD_TIME_SYNC_CH)	+= sprd_time_sync_ch.o
 obj-$(CONFIG_SPRD_USBPINMUX)	+= usbpinmux/
+obj-$(CONFIG_SPRD_DEBUG)	+= debug/
+obj-$(CONFIG_SPRD_SYSDUMP)	+= debug/sysdump/
+obj-$(CONFIG_SPRD_NATIVE_HANG_MONITOR)	+= debug/native_hang_monitor/
+obj-$(CONFIG_SPRD_HANG_DEBUG)	+= debug/hang_debug/

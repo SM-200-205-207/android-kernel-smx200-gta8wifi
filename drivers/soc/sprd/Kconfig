@@ -90,3 +90,5 @@ menuconfig SPRD_POWER
 
 source "drivers/soc/sprd/power/Kconfig"
 source "drivers/soc/sprd/usbpinmux/Kconfig"
+
+source "drivers/soc/sprd/debug/Kconfig"
